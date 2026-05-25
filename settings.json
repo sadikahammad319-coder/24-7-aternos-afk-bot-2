@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Clutchersop.aternos.me:37132",
+    "ip": "Clutchersop.aternos.me",
     "port": 37132,
     "version": "1.20.1",
     "try-creative": false
